@@ -1,5 +1,4 @@
-# A centralized PostgreSQL-based data integration platform
-designed for a multi-location pharmacy organization.
+# A centralized PostgreSQL-based data integration platform designed for a multi-location pharmacy organization.
 
 Technologies
 -------------
