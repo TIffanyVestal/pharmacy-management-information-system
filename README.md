@@ -289,13 +289,10 @@ images/
 Potential future improvements include:
 
 - Web-based user interface
-- Automated scheduled ETL jobs
 - Interactive Power BI dashboards
 - Advanced predictive inventory forecasting
 - Machine Learning demand prediction
-- Role-based security enhancements
 - Cloud database deployment
-- REST API integration
 
 ---
 
