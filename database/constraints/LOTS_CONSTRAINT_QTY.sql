@@ -1,0 +1,3 @@
+ALTER TABLE inventory_lots
+ADD CONSTRAINT LOT_CONSTRAINT_QTY
+CHECK (lot_qty IS NOT NULL AND lot_qty > 0);

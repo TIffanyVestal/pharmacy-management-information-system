@@ -1,0 +1,896 @@
+"","item_name","loc_id","avg_qty","std_dev_qty","clusterID"
+"1","Bug Spray",1,1.5,0.53,2
+"2","Gloves (Box)",2,2.13,1.64,3
+"3","Antiseptic Wipes 12 oz",3,2.25,0.96,3
+"4","Paper Towels 24 oz",2,1.75,0.89,2
+"5","Nebulizer Kit 90 ct",3,1,0,2
+"6","Atorvastatin 250 mg Syrup",2,1.82,0.98,3
+"7","Gauze Pads 4 pack",1,1,0,2
+"8","Antacid Tablets 2% Drops",1,3,0,1
+"9","Hydrochlorothiazide 2% Solution",2,2.25,1.48,3
+"10","Allergy Relief 1% Ointment",2,1.5,0.58,2
+"11","Bandage Assortment 12 oz",3,2.33,1.53,3
+"12","Amlodipine 10 mg Tablets",2,2.86,1.57,3
+"13","Gummy Bears 8 oz",3,2,1.26,3
+"14","Losartan 1% Cream",2,1.83,0.75,2
+"15","Bandage Assortment 4 pack",2,2,0,2
+"16","Hydrocortisone Cream 1% Tablets",3,2.75,0.96,3
+"17","Hydrocortisone Cream 50 mg Solution",1,1.6,0.89,2
+"18","Levothyroxine 50 mg Capsules",3,2,1.29,3
+"19","First Aid Tape 12 oz",1,1.67,0.58,2
+"20","Crutches 24 oz",3,2,1.73,3
+"21","Ibuprofen 10 mg Inhaler",3,1.67,0.82,2
+"22","Paper Towels 1 pack",2,2.33,1.15,3
+"23","Nasal Spray 500 mg Syrup",2,1.6,0.55,2
+"24","Citalopram 500 mg Tablets",1,2.25,1.39,3
+"25","UNKNOWN",2,2.25,1,3
+"26","Teething Gel 24 oz",1,2,0,2
+"27","Amoxicillin 500 mg Solution",3,2,1,3
+"28","Baby Shampoo",2,1.67,0.58,2
+"29","Multivitamin 50 mg Tablets",2,1.75,0.96,2
+"30","Hydrocortisone Cream 500 mg Capsules",1,1.86,0.9,3
+"31","Ibuprofen 100 mg Ointment",2,1.56,0.88,2
+"32","Sunscreen",1,2,1,3
+"33","Vitamin C 500 mg Ointment",2,1,0,2
+"34","Baby Lotion 1 pack",2,3,0,1
+"35","Blood Pressure Cuff 8 oz",2,1.67,0.58,2
+"36","Trash Bags 120 ct",1,2.25,0.96,3
+"37","Gloves (Box)",3,1.63,0.74,2
+"38","Anti-Diarrheal 1% Inhaler",2,2.33,1.66,3
+"39","Mints 1 pack",1,2.5,0.71,3
+"40","Dish Soap 120 ct",2,1.5,0.71,2
+"41","Lisinopril 20 mg Tablets",1,2,1.26,3
+"42","Anti-Diarrheal 5 mg Solution",2,2.67,1.53,3
+"43","Gummy Bears 120 ct",3,2.5,0.71,3
+"44","Lisinopril 10 mg Solution",2,2,1.22,3
+"45","Lisinopril 20 mg Inhaler",3,2.57,1.27,3
+"46","Cleaning Wipes 90 ct",3,1,0,2
+"47","Citalopram 1% Drops",2,2.22,0.97,3
+"48","Baby Wipes 30 ct",2,2.67,0.82,3
+"49","Trash Bags 4 pack",2,2.15,0.55,2
+"50","Pepto Chewables 250 mg Syrup",3,1.33,0.58,2
+"51","Omeprazole 50 mg Capsules",2,1.88,1.13,3
+"52","Vitamin C 0.5% Tablets",2,2,1,3
+"53","Sour Gummies 12 oz",2,3,0,1
+"54","Light Bulbs 4 pack",3,1.4,0.89,2
+"55","Hydrochlorothiazide 1% Ointment",3,1.71,0.76,2
+"56","Vitamin C 2% Cream",1,1.5,0.58,2
+"57","Gummy Bears 4 pack",1,1.75,0.96,2
+"58","Bags (Pack) 2 pack",3,2.67,1.03,3
+"59","Citalopram 500 mg Tablets",3,1.88,0.64,2
+"60","Trash Bags 12 oz",3,2,0,2
+"61","Amoxicillin",2,2.29,0.76,3
+"62","Sertraline 10 mg Ointment",2,2.1,1.12,3
+"63","Multivitamin 2% Drops",1,2.5,0.71,3
+"64","Gauze Pads 16 oz",2,1.5,0.71,2
+"65","Hand Sanitizer 1 pack",2,2.5,0.71,3
+"66","Nasal Spray 5 mg Tablets",2,1.83,1.17,3
+"67","Nasal Spray 20 mg Syrup",3,3,0.82,1
+"68","Ibuprofen",1,1.75,1.12,3
+"69","Baby Lotion 8 oz",2,2,0,2
+"70","Heating Pad",3,2.14,1.21,3
+"71","Label Rolls 12 oz",2,1.33,0.58,2
+"72","Allergy Relief 0.5% Cream",3,1.86,1.07,3
+"73","Cough Syrup 2% Capsules",3,2.5,1.52,3
+"74","Metformin 1% Tablets",1,2.2,1.3,3
+"75","Hand Warmers 24 oz",3,4,0,1
+"76","Hand Warmers 120 ct",2,1.75,0.96,2
+"77","Metformin 100 mg Capsules",2,1.77,1.01,3
+"78","Hand Sanitizer 24 oz",2,3,0,1
+"79","Omeprazole 500 mg Cream",1,2,1.2,3
+"80","Amoxicillin 10 mg Capsules",2,2.75,1.5,3
+"81","Chocolate Bar",1,2.5,1.38,3
+"82","Gauze Pads 24 oz",2,2.67,1.53,3
+"83","Bags (Pack) 120 ct",2,1.25,0.5,2
+"84","Amlodipine 20 mg Cream",2,1.7,0.82,2
+"85","Allergy Season Pack 12 oz",1,2.5,2.12,3
+"86","Paper Towels 4 pack",1,1.67,1.15,3
+"87","Metformin 1% Tablets",3,1.83,0.75,2
+"88","Lisinopril 5 mg Tablets",1,2,1,3
+"89","Levothyroxine 500 mg Ointment",3,2.5,1.91,3
+"90","Anti-Diarrheal 50 mg Tablets",3,2,0.82,3
+"91","Label Rolls 2 pack",1,1,0,2
+"92","Thermometer 16 oz",3,3,1.63,3
+"93","Lisinopril 1% Solution",3,3,2.16,3
+"94","Citalopram 100 mg Cream",1,2.2,1.14,3
+"95","Anti-Diarrheal 20 mg Drops",2,5,0,1
+"96","Levothyroxine 50 mg Capsules",2,2.86,1.35,3
+"97","Citalopram 500 mg Tablets",2,2.33,1.21,3
+"98","Fluoxetine 50 mg Drops",2,2.13,1.13,3
+"99","Hand Sanitizer 90 ct",3,2.4,1.52,3
+"100","Losartan 2% Cream",3,2.13,0.83,3
+"101","Nasal Spray 2% Ointment",1,3,0,1
+"102","Sleep Aid 50 mg Inhaler",2,1.25,0.5,2
+"103","Lisinopril 1% Solution",1,3,1,3
+"104","Citalopram 250 mg Drops",2,1.25,0.5,2
+"105","Anti-Diarrheal 5 mg Solution",3,3,0,1
+"106","Sour Gummies 4 pack",3,1.33,0.58,2
+"107","Levothyroxine 20 mg Inhaler",1,2,1.1,3
+"108","Sleep Aid 5 mg Drops",3,1.4,0.55,2
+"109","Nasal Spray 2% Ointment",2,1.5,0.58,2
+"110","Dish Soap 4 pack",1,1.86,0.69,2
+"111","Allergy Season Pack 60 ct",3,1.5,0.71,2
+"112","Lisinopril 20 mg Inhaler",2,1.87,1.06,3
+"113","Allergy Relief 10 mg Cream",3,2.4,1.14,3
+"114","Hard Candy 120 ct",1,2,0,2
+"115","Hand Warmers 120 ct",3,3,1.41,3
+"116","Albuterol 0.5% Cream",3,1.88,0.99,3
+"117","Pepto Chewables 2% Inhaler",1,1.67,1.15,3
+"118","Sour Gummies 12 oz",3,1.67,1.15,3
+"119","Light Bulbs 90 ct",1,2,1,3
+"120","Gummy Bears 30 ct",3,1.67,0.58,2
+"121","Sunscreen",2,1.46,0.88,2
+"122","Sertraline 20 mg Solution",3,1.71,0.76,2
+"123","Sour Gummies 120 ct",1,1.67,0.58,2
+"124","Losartan 10 mg Syrup",1,1.83,0.98,3
+"125","Albuterol 5 mg Syrup",3,1.9,0.99,3
+"126","Laundry Detergent 1 pack",2,1.75,0.96,2
+"127","Bug Spray",2,1.4,0.89,2
+"128","Thermometer 30 ct",3,1.33,0.82,2
+"129","Blood Pressure Cuff 4 pack",3,1.25,0.5,2
+"130","Anti-Diarrheal 20 mg Drops",3,2.67,0.58,1
+"131","Atorvastatin 50 mg Cream",1,1.6,0.89,2
+"132","Chocolate Bar 1 pack",1,1.4,0.55,2
+"133","Gummy Bears 90 ct",2,3.5,0.71,1
+"134","Pepto Chewables 5 mg Cream",1,2.33,1.37,3
+"135","Acetaminophen 10 mg Tablets",3,2.5,1.38,3
+"136","Amlodipine 1% Solution",2,1.5,0.76,2
+"137","Amoxicillin 10 mg Capsules",3,1.89,0.78,2
+"138","Paper Towels 24 oz",3,2.17,1.33,3
+"139","Sertraline 10 mg Ointment",1,1.75,0.86,2
+"140","Hydrocortisone Cream 100 mg Ointment",3,2,1,3
+"141","Nebulizer Kit 30 ct",3,1.8,0.84,2
+"142","Allergy Relief 10 mg Tablets",2,2,1.15,3
+"143","Vitamin C 0.5% Ointment",2,2.83,0.75,1
+"144","Paper Towels 24 oz",1,3,0,1
+"145","Light Bulbs 90 ct",3,1.6,0.89,2
+"146","Gauze Pads 24 oz",3,2.6,1.14,3
+"147","Diapers 60 ct",2,1.4,0.55,2
+"148","Allergy Season Pack 60 ct",1,1.67,1.15,3
+"149","Trash Bags 12 oz",1,1.75,1.5,3
+"150","Omeprazole 0.5% Tablets",1,2.5,1.08,3
+"151","Hydrochlorothiazide 1% Drops",2,2,0.76,2
+"152","Crutches",3,2.5,1.31,3
+"153","Dish Soap 120 ct",3,1.5,0.58,2
+"154","Receipt Paper 30 ct",3,2,0.82,3
+"155","Hydrocortisone Cream 500 mg Capsules",3,1.89,0.6,2
+"156","Laundry Detergent 24 oz",1,2,0,2
+"157","Omeprazole 1% Syrup",1,2,0.87,3
+"158","Metformin 10 mg Solution",2,1.63,0.52,2
+"159","Baby Lotion 24 oz",2,2.33,0.82,3
+"160","Amlodipine 100 mg Capsules",1,1.86,1.46,3
+"161","Baby Wipes 4 pack",2,3,0,1
+"162","Amoxicillin 2% Tablets",3,2.44,1.59,3
+"163","Dish Soap 12 oz",3,5,0,1
+"164","Pepto Chewables 5 mg Cream",3,1.33,0.58,2
+"165","Sour Gummies 12 oz",1,2,0,2
+"166","Metformin 5 mg Syrup",3,2.17,0.98,3
+"167","Bags (Pack) 12 oz",2,1,0,2
+"168","Amlodipine 20 mg Ointment",1,2.29,0.95,3
+"169","Sleep Aid 20 mg Syrup",2,1.78,0.97,3
+"170","Diapers",1,2,1.41,3
+"171","Hydrocortisone Cream 1% Tablets",2,2.29,1.11,3
+"172","Nasal Spray 250 mg Capsules",2,2,0,2
+"173","Hydrochlorothiazide 1% Drops",3,2,0.63,2
+"174","Cough Syrup 100 mg Tablets",3,2.33,0.58,3
+"175","Sertraline 0.5% Drops",3,1.57,0.98,2
+"176","Dish Soap 16 oz",1,2.67,1.15,3
+"177","Nasal Spray 20 mg Solution",3,2.57,2.51,3
+"178","Citalopram 100 mg Cream",2,2.33,0.52,3
+"179","Paper Towels 1 pack",1,1.67,1.15,3
+"180","Metformin 100 mg Capsules",1,2,0.94,3
+"181","Amlodipine 20 mg Tablets",2,1.71,0.76,2
+"182","Vitamin C 500 mg Ointment",1,1.8,0.84,2
+"183","Baby Lotion 24 oz",1,1.8,0.45,2
+"184","Amoxicillin 10 mg Ointment",1,2.09,1.04,3
+"185","Gauze Pads 120 ct",1,1.75,0.5,2
+"186","Allergy Relief 20 mg Ointment",1,1.5,0.71,2
+"187","Bandage Assortment 4 pack",3,2.4,1.14,3
+"188","Paper Towels",1,1.75,0.96,2
+"189","Laundry Detergent 120 ct",2,1.5,0.71,2
+"190","Lisinopril 10 mg Tablets",3,2.6,1.51,3
+"191","Baby Wipes 30 ct",3,1,0,2
+"192","Label Rolls 4 pack",1,3,0,1
+"193","First Aid Tape",2,2.14,1.21,3
+"194","Albuterol 100 mg Drops",2,2.45,1.13,3
+"195","First Aid Tape 12 oz",2,2.88,1.36,3
+"196","Crutches 30 ct",3,2.5,2.12,3
+"197","Air Freshener 90 ct",1,1.5,0.71,2
+"198","Sertraline 250 mg Drops",2,1.89,0.78,2
+"199","Hand Sanitizer",1,3,0,1
+"200","Acetaminophen 2% Inhaler",2,2.29,1.38,3
+"201","Hand Sanitizer 2 pack",3,1.5,0.55,2
+"202","Lisinopril 20 mg Tablets",3,2,1.15,3
+"203","Sertraline 100 mg Drops",2,1.9,1.1,3
+"204","Allergy Relief 10 mg Tablets",3,1,0,2
+"205","Albuterol 20 mg Syrup",2,1.83,0.75,2
+"206","Heating Pad",1,1.75,0.5,2
+"207","Gloves (Box) 24 oz",1,1,0,2
+"208","Anti-Diarrheal 0.5% Tablets",1,2,1.41,3
+"209","Dish Soap 12 oz",1,2,0,2
+"210","Thermometer 16 oz",2,2,1,3
+"211","Hand Warmers 90 ct",3,1.8,1.3,3
+"212","Albuterol 0.5% Cream",1,2,1.41,3
+"213","Amlodipine 10 mg Inhaler",1,2.6,0.89,3
+"214","Baby Wipes 4 pack",1,2.75,0.96,3
+"215","Levothyroxine 100 mg Inhaler",2,2.27,1.1,3
+"216","Amlodipine 1% Solution",3,2.14,0.95,3
+"217","Amlodipine 10 mg Tablets",1,1.5,0.71,2
+"218","UNKNOWN",1,1.6,0.83,2
+"219","Anti-Diarrheal 5 mg Ointment",2,1.67,0.82,2
+"220","Metformin 5 mg Capsules",3,2,1.15,3
+"221","Losartan 20 mg Drops",3,1.17,0.41,2
+"222","Vitamin C 10 mg Inhaler",2,1.6,0.89,2
+"223","Albuterol 50 mg Inhaler",1,2,1.15,3
+"224","Ibuprofen 50 mg Inhaler",2,2,0.71,2
+"225","Anti-Diarrheal 5 mg Ointment",1,2.5,2.12,3
+"226","Vitamin C 0.5% Tablets",3,2,1.41,3
+"227","Teething Gel 90 ct",1,1,0,2
+"228","Pepto Chewables 20 mg Drops",2,2.5,1.65,3
+"229","Acetaminophen 100 mg Solution",3,2,0.82,3
+"230","Acetaminophen 10 mg Tablets",1,2.67,2.89,3
+"231","Bandage Assortment 12 oz",2,1.43,0.79,2
+"232","Antacid Tablets 500 mg Tablets",1,2.3,1.06,3
+"233","Amlodipine 100 mg Capsules",3,1.83,0.94,3
+"234","Trash Bags 2 pack",3,2.63,1.3,3
+"235","Baby Shampoo 30 ct",2,1,0,2
+"236","Trash Bags 12 oz",2,2.25,0.96,3
+"237","Antacid Tablets 2% Solution",1,2.5,0.58,3
+"238","Hand Sanitizer 60 ct",3,1,0,2
+"239","Crutches 16 oz",2,2.33,1.15,3
+"240","Amoxicillin 10 mg Ointment",2,1.62,0.77,2
+"241","Multivitamin 2% Drops",2,3,0,1
+"242","Hydrocortisone Cream 50 mg Solution",2,1,0,2
+"243","Gabapentin 20 mg Inhaler",3,1.78,0.67,2
+"244","Dish Soap 12 oz",2,1,0,2
+"245","Air Freshener 60 ct",2,1.8,0.92,2
+"246","Label Rolls 2 pack",2,1,0,2
+"247","Atorvastatin 100 mg Cream",1,1.67,1.21,3
+"248","Teething Gel 90 ct",3,2,1.41,3
+"249","Crutches 30 ct",1,2,0,2
+"250","Baby Wipes 24 oz",2,2,1.41,3
+"251","Atorvastatin 100 mg Cream",2,1.88,1.13,3
+"252","Levothyroxine 50 mg Capsules",1,1.77,0.93,2
+"253","Holiday Candy 1 pack",2,3,0,1
+"254","Sunscreen 2 pack",1,1,0,2
+"255","Holiday Candy 120 ct",1,2.67,1.53,3
+"256","Acetaminophen 100 mg Solution",2,1.75,0.96,2
+"257","Chocolate Bar 8 oz",2,1.33,0.58,2
+"258","Atorvastatin 20 mg Cream",3,2,1.12,3
+"259","Label Rolls 4 pack",3,2,0.82,3
+"260","Sour Gummies 120 ct",3,1.86,0.69,2
+"261","Atorvastatin 20 mg Cream",2,2.09,0.94,3
+"262","Bags (Pack) 16 oz",2,2,1.73,3
+"263","Cough Syrup 0.5% Ointment",3,2,1.73,3
+"264","First Aid Tape 8 oz",1,2.56,1.13,3
+"265","Paper Towels 30 ct",2,2.14,1.07,3
+"266","Allergy Season Pack 12 oz",2,3,0,1
+"267","Sleep Aid 5 mg Syrup",2,2.4,1.52,3
+"268","Cleaning Wipes 12 oz",1,2,0,2
+"269","Pepto Chewables 250 mg Syrup",1,1.88,1.25,3
+"270","Air Freshener 2 pack",1,1.5,0.55,2
+"271","Omeprazole 500 mg Cream",3,1.8,0.84,2
+"272","Air Freshener 2 pack",3,1.5,1,2
+"273","Amlodipine 20 mg Ointment",2,2.3,0.95,3
+"274","Gauze Pads 4 pack",2,1.75,0.96,2
+"275","Hydrocortisone Cream 100 mg Syrup",3,1.6,0.55,2
+"276","Losartan 5 mg Tablets",3,2,1.55,3
+"277","Anti-Diarrheal 5 mg Solution",1,1.57,0.53,2
+"278","Cough Syrup 100 mg Tablets",1,1.86,0.9,3
+"279","Receipt Paper 90 ct",1,2,0,2
+"280","Citalopram 100 mg Cream",3,2,0.82,3
+"281","Hand Warmers 24 oz",2,2,0.71,2
+"282","Gummy Bears 30 ct",1,2.25,1.26,3
+"283","Mints 1 pack",2,1.5,0.71,2
+"284","Receipt Paper 60 ct",3,1,0,2
+"285","Cleaning Wipes 90 ct",1,1,0,2
+"286","Holiday Candy 1 pack",3,1,0,2
+"287","Atorvastatin 250 mg Syrup",1,1.25,0.46,2
+"288","Gloves (Box)",1,2.2,1.3,3
+"289","Metformin 500 mg Solution",3,2.56,1.13,3
+"290","Baby Shampoo",1,2,1,3
+"291","Amlodipine 10 mg Inhaler",3,1.63,0.74,2
+"292","Allergy Season Pack 60 ct",2,3,0,1
+"293","Antacid Tablets 2% Solution",3,2.5,1.22,3
+"294","Hydrocortisone Cream 500 mg Capsules",2,1.91,1.04,3
+"295","Hand Warmers 90 ct",2,1.25,0.5,2
+"296","Antacid Tablets 2% Solution",2,1.75,1.5,3
+"297","Baby Wipes 4 pack",3,2,1,3
+"298","Ibuprofen 100 mg Ointment",1,1.75,0.5,2
+"299","Label Rolls 2 pack",3,1,0,2
+"300","Sertraline 20 mg Solution",2,1.4,0.89,2
+"301","Hand Warmers 24 oz",1,4,0,1
+"302","Gummy Bears",1,4,0,1
+"303","Receipt Paper 2 pack",2,2,1,3
+"304","Antacid Tablets 500 mg Tablets",3,2.5,0.71,3
+"305","Cold Pack 30 ct",3,2.5,2.12,3
+"306","Trash Bags 2 pack",2,1.5,0.67,2
+"307","Acetaminophen 2% Inhaler",1,3,1.41,3
+"308","Hydrocortisone Cream 100 mg Syrup",1,1.67,0.58,2
+"309","Hydrocortisone Cream 5 mg Drops",1,2.5,0.71,3
+"310","Citalopram 1% Drops",1,2.56,1.33,3
+"311","Hydrochlorothiazide 5 mg Syrup",3,1.5,0.76,2
+"312","Gloves (Box) 24 oz",2,1,0,2
+"313","Amoxicillin 2% Tablets",2,1.9,0.57,2
+"314","Nasal Spray 250 mg Capsules",3,2.43,1.13,3
+"315","Sour Gummies 4 pack",1,1.4,0.89,2
+"316","Metformin 5 mg Syrup",2,2.29,1.07,3
+"317","Holiday Candy 16 oz",3,1,0,2
+"318","Nasal Spray 10 mg Inhaler",1,1,0,2
+"319","Omeprazole 50 mg Capsules",3,2,1,3
+"320","Albuterol 5 mg Syrup",2,1.88,1.13,3
+"321","Losartan 250 mg Capsules",3,2.86,1.77,3
+"322","Amlodipine 50 mg Cream",3,1.8,0.79,2
+"323","Levothyroxine 500 mg Ointment",1,1.8,0.79,2
+"324","Gabapentin 0.5% Inhaler",1,2.55,1.21,3
+"325","First Aid Tape 24 oz",3,2.2,1.3,3
+"326","Cold Pack 120 ct",1,2,0,2
+"327","Receipt Paper 30 ct",1,2.33,0.58,3
+"328","Gummy Bears 8 oz",2,2,0.71,2
+"329","Omeprazole 0.5% Tablets",3,2.44,1.13,3
+"330","Allergy Relief 2% Tablets",2,2.5,0.58,3
+"331","Anti-Diarrheal 50 mg Tablets",1,2.67,2.08,3
+"332","Gauze Pads 120 ct",3,2.57,0.53,1
+"333","Bandage Assortment 4 pack",1,4,0,1
+"334","Metformin 100 mg Capsules",3,1.75,1.06,3
+"335","Gloves (Box) 1 pack",3,1.6,0.55,2
+"336","Paper Towels 4 pack",2,2.33,1.21,3
+"337","Mints 1 pack",3,2,0,2
+"338","Metformin 10 mg Cream",1,2.14,0.9,3
+"339","Amoxicillin 50 mg Drops",3,2.4,1.52,3
+"340","Dish Soap 90 ct",2,1.33,0.58,2
+"341","Printer Ink",3,2,0.82,3
+"342","Hand Warmers 90 ct",1,2.33,1.53,3
+"343","Trash Bags 120 ct",3,1,0,2
+"344","Dish Soap 4 pack",3,2.29,1.8,3
+"345","Anti-Diarrheal 20 mg Drops",1,2.33,1.53,3
+"346","Thermometer 30 ct",2,1.6,0.89,2
+"347","Nasal Spray 2% Ointment",3,2,1.41,3
+"348","Hand Sanitizer",2,1.2,0.45,2
+"349","Bags (Pack) 120 ct",3,1.5,1,2
+"350","Cough Syrup 2% Capsules",1,2.2,0.84,3
+"351","Anti-Diarrheal 1% Ointment",1,1.71,1.11,3
+"352","Levothyroxine 500 mg Ointment",2,2.22,1.2,3
+"353","Vitamin C 10 mg Inhaler",1,1,0,2
+"354","Bags (Pack) 2 pack",1,2,1,3
+"355","Omeprazole 0.5% Tablets",2,1.5,0.58,2
+"356","Label Rolls 12 oz",1,1.75,0.96,2
+"357","Omeprazole 500 mg Cream",2,1.92,1,3
+"358","Nebulizer Kit 60 ct",3,1,0,2
+"359","Hand Sanitizer 90 ct",2,1.73,0.88,2
+"360","Antiseptic Wipes 4 pack",2,1.38,1.06,2
+"361","Laundry Detergent 1 pack",1,2,1.73,3
+"362","First Aid Tape 120 ct",2,1.17,0.41,2
+"363","Acetaminophen 250 mg Solution",2,1.8,0.45,2
+"364","Cleaning Wipes 90 ct",2,2.2,0.84,3
+"365","Fluoxetine 10 mg Drops",3,2.5,3,3
+"366","Hydrochlorothiazide 2% Solution",3,1.71,1.11,3
+"367","Trash Bags 120 ct",2,4,3.46,3
+"368","Nebulizer Kit 60 ct",2,2,1.41,3
+"369","Crutches",1,2,0.82,3
+"370","Teething Gel 60 ct",3,2.5,0.71,3
+"371","Lisinopril 100 mg Cream",1,2.7,1.77,3
+"372","Acetaminophen 250 mg Solution",3,2.67,1.53,3
+"373","Lisinopril 1% Capsules",1,1.88,0.83,2
+"374","Gauze Pads 12 oz",2,2,0,2
+"375","Baby Lotion 60 ct",1,1.5,0.71,2
+"376","Gummy Bears",2,2.25,0.5,2
+"377","Omeprazole 50 mg Ointment",1,1.71,1.14,3
+"378","Heating Pad 16 oz",2,1,0,2
+"379","Lisinopril 0.5% Cream",1,1.6,0.55,2
+"380","Holiday Candy 16 oz",1,1.33,0.58,2
+"381","Losartan 10 mg Syrup",2,2,0.76,2
+"382","Gauze Pads 16 oz",3,2,1.2,3
+"383","Chocolate Bar 30 ct",3,1.4,0.55,2
+"384","Gauze Pads 120 ct",2,1.75,0.96,2
+"385","Allergy Relief 0.5% Cream",2,2,0.93,3
+"386","Ibuprofen 10 mg Inhaler",1,3,0,1
+"387","Losartan 2% Cream",1,2,0,2
+"388","Bug Spray 90 ct",2,2.33,1.15,3
+"389","Blood Pressure Cuff 8 oz",1,2,0,2
+"390","Albuterol 100 mg Drops",1,2,1,3
+"391","Metformin 10 mg Cream",2,2.17,1.03,3
+"392","Metformin 5 mg Capsules",2,2.3,1.34,3
+"393","Hand Sanitizer 90 ct",1,1.92,1.24,3
+"394","Air Freshener 60 ct",1,1.8,0.84,2
+"395","First Aid Tape 24 oz",1,1.67,1.15,3
+"396","Vitamin C 500 mg Ointment",3,2,1,3
+"397","Atorvastatin 50 mg Cream",2,2,0.74,2
+"398","Sertraline 100 mg Cream",1,2.08,1.26,3
+"399","Fluoxetine 10 mg Drops",1,2.67,0.58,1
+"400","Dish Soap 4 pack",2,2,1.53,3
+"401","Levothyroxine 20 mg Inhaler",2,2.56,1.24,3
+"402","Nebulizer Kit 90 ct",2,2.33,1.53,3
+"403","Crutches 30 ct",2,2,0,2
+"404","Sertraline 0.5% Inhaler",2,1.9,1.29,3
+"405","Hydrochlorothiazide 5 mg Syrup",1,1.78,1.3,3
+"406","Holiday Candy 120 ct",3,1.6,0.89,2
+"407","Trash Bags 2 pack",1,2.22,2.22,3
+"408","Teething Gel 24 oz",2,1.75,0.5,2
+"409","Amlodipine 10 mg Inhaler",2,2.5,1.51,3
+"410","Ibuprofen 1% Syrup",2,2.33,1.15,3
+"411","Lisinopril 5 mg Tablets",3,1.57,1.13,3
+"412","Hydrocortisone Cream 5 mg Drops",2,1,0,2
+"413","Laundry Detergent 24 oz",2,1.5,1.22,3
+"414","Hand Warmers 30 ct",1,1,0,2
+"415","Allergy Relief 1% Ointment",3,2.5,1.73,3
+"416","Diapers 30 ct",1,1,0,2
+"417","First Aid Tape 120 ct",1,1.7,0.95,2
+"418","Losartan 5 mg Tablets",2,2,0.63,2
+"419","Losartan 250 mg Capsules",1,2.09,1.14,3
+"420","Holiday Candy 16 oz",2,1,0,2
+"421","Allergy Relief 2% Tablets",1,2.25,0.96,3
+"422","Citalopram 250 mg Ointment",3,2.17,1.33,3
+"423","Holiday Candy 120 ct",2,2,1.29,3
+"424","Levothyroxine 1% Syrup",1,2.44,1.13,3
+"425","Gauze Pads 24 oz",1,1.25,0.5,2
+"426","Nasal Spray 500 mg Syrup",1,1.33,0.58,2
+"427","Fluoxetine 50 mg Drops",1,2.17,1.47,3
+"428","Metformin 5 mg Capsules",1,2.8,1.3,3
+"429","Gabapentin 50 mg Syrup",1,1,0,2
+"430","Antacid Tablets 0.5% Solution",1,2,1,3
+"431","Ice Pack 8 oz",1,2.25,1.26,3
+"432","Bandage Assortment 24 oz",3,2,1.41,3
+"433","Allergy Relief 2% Tablets",3,2.67,0.58,1
+"434","Levothyroxine 100 mg Inhaler",3,1.36,0.67,2
+"435","Thermometer 24 oz",3,1.33,0.58,2
+"436","Lisinopril 1% Capsules",3,2.2,0.84,3
+"437","Hydrochlorothiazide 5 mg Syrup",2,2,1.04,3
+"438","Blood Pressure Cuff 8 oz",3,2.33,1.15,3
+"439","Cleaning Wipes 4 pack",3,1.5,0.58,2
+"440","Gabapentin 0.5% Drops",1,1.89,2.03,3
+"441","Citalopram 250 mg Drops",3,1.86,0.9,3
+"442","Sertraline 100 mg Capsules",1,2.18,0.87,3
+"443","Bandage Assortment 24 oz",1,1.6,0.89,2
+"444","Levothyroxine 250 mg Cream",3,2.75,1.82,3
+"445","Hydrocortisone Cream 10 mg Syrup",3,2,1.41,3
+"446","Baby Lotion 24 oz",3,2.45,1.21,3
+"447","Nasal Spray 0.5% Syrup",2,1,0,2
+"448","Antiseptic Wipes 12 oz",1,1.5,0.71,2
+"449","Mints 60 ct",1,2.75,1.71,3
+"450","Hydrochlorothiazide 1% Drops",4,1,0,2
+"451","Bags (Pack) 12 oz",3,3,0,1
+"452","Antacid Tablets 50 mg Capsules",3,1.67,0.58,2
+"453","Antacid Tablets 100 mg Capsules",3,2,1.41,3
+"454","Fluoxetine 50 mg Drops",3,2,1.12,3
+"455","Gabapentin 0.5% Solution",3,2.15,1.07,3
+"456","Bandage Assortment 1 pack",3,1.67,0.82,2
+"457","Cold Pack 2 pack",2,3,0,1
+"458","Sertraline 0.5% Drops",1,2,1,3
+"459","Baby Lotion 60 ct",2,2,0,2
+"460","Ice Pack 90 ct",2,1.5,0.71,2
+"461","Lisinopril 0.5% Inhaler",3,1.5,1,2
+"462","First Aid Tape 8 oz",2,1.71,0.76,2
+"463","Chocolate Bar 30 ct",1,2,0,2
+"464","Baby Lotion 1 pack",1,2.5,0.71,3
+"465","Baby Shampoo 30 ct",1,1.8,1.3,3
+"466","Sunscreen 60 ct",1,2.33,1.53,3
+"467","Bug Spray 90 ct",3,1.5,0.71,2
+"468","Metformin 10 mg Solution",3,2.57,1.4,3
+"469","Mints 30 ct",3,1,0,2
+"470","Acetaminophen 10 mg Tablets",2,1.8,0.84,2
+"471","Gauze Pads 12 oz",3,1,0,2
+"472","Metformin 500 mg Solution",1,2,0.82,3
+"473","Dish Soap 90 ct",3,1.75,0.71,2
+"474","Hand Sanitizer 2 pack",1,2,1.41,3
+"475","Antacid Tablets 100 mg Capsules",1,1.5,0.71,2
+"476","Heating Pad 2 pack",3,1,0,2
+"477","Allergy Season Pack 4 pack",2,2.6,1.14,3
+"478","Losartan 1% Cream",3,2,1.15,3
+"479","Sertraline 10 mg Ointment",3,2.23,1.09,3
+"480","Fluoxetine 10 mg Drops",2,2.18,1.25,3
+"481","First Aid Tape 4 pack",3,1.83,1.17,3
+"482","Losartan 20 mg Drops",1,1.8,0.84,2
+"483","Gabapentin 20 mg Inhaler",2,2.5,1.31,3
+"484","Antacid Tablets 50 mg Capsules",2,1.86,1.21,3
+"485","Atorvastatin 50 mg Cream",3,2,1.41,3
+"486","Sertraline 100 mg Capsules",3,1.78,1.09,3
+"487","Cold Pack 30 ct",2,1,0,2
+"488","Sertraline 100 mg Cream",3,1.83,0.94,3
+"489","Nasal Spray 100 mg Tablets",1,2,0.82,3
+"490","Antacid Tablets 500 mg Tablets",2,2.44,1.33,3
+"491","Hydrochlorothiazide 1% Drops",1,1.5,0.71,2
+"492","Gabapentin 0.5% Inhaler",3,1.8,0.45,2
+"493","Bandage Assortment 1 pack",1,3,0,1
+"494","Allergy Relief 10 mg Tablets",1,2.5,0.71,3
+"495","Amlodipine 20 mg Tablets",3,2,0.67,2
+"496","Ibuprofen 100 mg Ointment",3,1,0,2
+"497","Gloves (Box) 1 pack",1,1,0,2
+"498","Gauze Pads 12 oz",1,1.5,0.71,2
+"499","Cold Pack 30 ct",1,2,0,2
+"500","Chocolate Bar 30 ct",2,3,0,1
+"501","Gummy Bears 4 pack",3,2,0,2
+"502","Mints 30 ct",1,2.33,1.53,3
+"503","Albuterol 50 mg Inhaler",2,1.89,0.93,3
+"504","Bandage Assortment 1 pack",2,1.5,0.71,2
+"505","Sertraline 0.5% Inhaler",3,2.13,1.89,3
+"506","Amlodipine 100 mg Capsules",2,2.17,1.17,3
+"507","Mints 60 ct",3,1.5,0.58,2
+"508","Atorvastatin 50 mg Drops",2,2,0.82,3
+"509","Pepto Chewables 20 mg Drops",3,1.8,0.92,2
+"510","Paper Towels",2,2.54,1.33,3
+"511","Thermometer 24 oz",2,1.25,0.5,2
+"512","Thermometer 120 ct",3,1.4,0.55,2
+"513","Sertraline 100 mg Cream",2,2.26,1.33,3
+"514","Metformin 10 mg Solution",1,1.75,0.89,2
+"515","Pill Organizer 12 oz",3,1,0,2
+"516","Levothyroxine 1% Syrup",3,1.67,1,2
+"517","Chocolate Bar 8 oz",3,2,0,2
+"518","Levothyroxine 1% Tablets",3,1.67,0.82,2
+"519","Vitamin C 2% Cream",3,2.67,2.89,3
+"520","Thermometer 24 oz",1,1.83,1.17,3
+"521","Amlodipine 20 mg Cream",3,1.38,0.74,2
+"522","Losartan 5 mg Tablets",1,1.6,0.89,2
+"523","Antacid Tablets 1% Inhaler",2,2.33,1,3
+"524","Hand Warmers 1 pack",2,1.8,1.3,3
+"525","Lisinopril 10 mg Tablets",1,2.29,1.25,3
+"526","Pill Organizer 12 oz",2,2.33,0.58,3
+"527","Amlodipine 20 mg Cream",1,2,1.22,3
+"528","Antacid Tablets 2% Drops",3,1.5,0.71,2
+"529","Sertraline 5 mg Cream",2,2.33,1.15,3
+"530","Multivitamin 50 mg Tablets",1,2.33,1.15,3
+"531","Sertraline 100 mg Drops",1,2.67,0.82,3
+"532","Multivitamin 2% Drops",3,1.67,1.15,3
+"533","Mints 24 oz",1,4,0,1
+"534","Atorvastatin 100 mg Cream",3,1.55,0.82,2
+"535","Amoxicillin 500 mg Solution",2,2.43,0.98,3
+"536","Pepto Chewables 2% Inhaler",2,1.5,0.71,2
+"537","Hydrochlorothiazide 1% Ointment",1,1.63,0.74,2
+"538","Paper Towels 30 ct",3,2.33,0.58,3
+"539","Lisinopril 100 mg Drops",1,3.17,1.47,3
+"540","Nasal Spray 5 mg Tablets",1,1.75,0.5,2
+"541","Cleaning Wipes 12 oz",3,3,0,1
+"542","Laundry Detergent 120 ct",1,2,1.41,3
+"543","Citalopram 250 mg Ointment",1,1.67,1.03,2
+"544","Receipt Paper 2 pack",1,2.5,0.71,3
+"545","Baby Shampoo 2 pack",2,2.25,1.5,3
+"546","Light Bulbs 4 pack",1,1.25,0.5,2
+"547","Heating Pad 2 pack",1,3,1.41,3
+"548","Amoxicillin 50 mg Drops",2,1.88,0.83,2
+"549","First Aid Tape 4 pack",1,1.2,0.45,2
+"550","Gabapentin 50 mg Syrup",3,2.67,1.41,3
+"551","Losartan 10 mg Syrup",3,1.88,0.99,3
+"552","Bandage Assortment 30 ct",2,2.14,1.35,3
+"553","Ibuprofen 250 mg Drops",2,1,0,2
+"554","Antacid Tablets 0.5% Solution",2,2.25,1.5,3
+"555","Sertraline 100 mg Drops",3,2,0.93,3
+"556","Ibuprofen",3,1.73,1.01,3
+"557","Trash Bags 4 pack",1,1.67,1,2
+"558","Receipt Paper",3,1.2,0.45,2
+"559","Receipt Paper 2 pack",3,1.67,1.15,3
+"560","Lisinopril 100 mg Drops",3,2.25,1.16,3
+"561","Hydrochlorothiazide 1% Ointment",2,1.91,0.54,2
+"562","Cough Syrup 20 mg Syrup",3,2.33,0.82,3
+"563","Nasal Spray 20 mg Solution",1,1.5,0.71,2
+"564","Anti-Diarrheal 5 mg Ointment",3,1.5,0.58,2
+"565","Lisinopril 5 mg Tablets",2,2.62,1.66,3
+"566","Baby Shampoo 30 ct",3,2,1.41,3
+"567","Hand Warmers 1 pack",3,2.14,1.86,3
+"568","Lisinopril 0.5% Inhaler",2,1.89,1.05,3
+"569","Multivitamin 50 mg Tablets",3,1.83,0.98,3
+"570","Nasal Spray 0.5% Syrup",1,2.5,0.71,3
+"571","Laundry Detergent 1 pack",3,2,1.41,3
+"572","Sertraline 5 mg Cream",3,1.7,0.48,2
+"573","Sunscreen 60 ct",2,1.86,0.9,3
+"574","Thermometer 16 oz",1,2,1,3
+"575","Chocolate Bar",2,2,1.15,3
+"576","Ibuprofen 50 mg Inhaler",3,2,1.1,3
+"577","First Aid Tape",1,2.5,1.29,3
+"578","Amoxicillin 500 mg Solution",1,2.11,0.93,3
+"579","Cough Syrup 2% Capsules",2,2.33,1.15,3
+"580","Albuterol 50 mg Inhaler",3,2.57,1.51,3
+"581","Air Freshener 60 ct",3,2,0,2
+"582","Omeprazole 50 mg Ointment",2,1.65,1,2
+"583","Sleep Aid 20 mg Syrup",1,2.67,1.53,3
+"584","Nasal Spray 20 mg Syrup",1,2.5,1.07,3
+"585","Anti-Diarrheal 1% Inhaler",1,2.5,1.05,3
+"586","Diapers",3,2,0.82,3
+"587","Chocolate Bar 4 pack",2,1.67,0.52,2
+"588","Diapers 60 ct",3,1.67,1.15,3
+"589","Baby Lotion 60 ct",3,2,0,2
+"590","Omeprazole 50 mg Ointment",3,2.29,1.14,3
+"591","Nebulizer Kit 30 ct",1,1.5,0.71,2
+"592","Levothyroxine 250 mg Cream",1,2.64,1.45,3
+"593","Sunscreen 24 oz",3,1.33,0.58,2
+"594","First Aid Tape",3,2.33,1.53,3
+"595","Gummy Bears 90 ct",3,2,1.41,3
+"596","Albuterol 20 mg Syrup",1,1.8,1.4,3
+"597","Thermometer 120 ct",2,1.75,0.96,2
+"598","Heating Pad 2 pack",2,2.6,1.14,3
+"599","Amoxicillin 10 mg Capsules",1,2.17,1.17,3
+"600","Chocolate Bar 4 pack",3,2,1.41,3
+"601","Bandage Assortment 8 oz",3,3,0,1
+"602","Antacid Tablets 0.5% Solution",3,1.75,1.5,3
+"603","Cold Pack 120 ct",2,1.5,0.84,2
+"604","Gabapentin 0.5% Solution",2,2.3,1.57,3
+"605","Sunscreen",3,3,1,3
+"606","Cough Syrup 0.5% Ointment",1,2.75,2.22,3
+"607","Citalopram 250 mg Drops",1,2,0.71,2
+"608","Chocolate Bar 8 oz",1,1.5,0.71,2
+"609","Levothyroxine 100 mg Cream",2,2.64,1.78,3
+"610","Receipt Paper 90 ct",3,1.5,0.71,2
+"611","Holiday Candy 1 pack",1,1.67,1.15,3
+"612","Amlodipine 1% Solution",1,1.89,1.27,3
+"613","Holiday Candy 90 ct",3,1.8,0.84,2
+"614","Albuterol 100 mg Tablets",2,2.17,1.17,3
+"615","Blood Pressure Cuff 4 pack",1,1,0,2
+"616","Sleep Aid 5 mg Syrup",3,2,1.41,3
+"617","Bags (Pack) 120 ct",1,2,1.41,3
+"618","Pepto Chewables 2% Inhaler",3,1.67,0.58,2
+"619","Metformin 10 mg Cream",3,2.09,1.22,3
+"620","Lisinopril 0.5% Inhaler",1,2.83,1.47,3
+"621","Amoxicillin 50 mg Drops",1,2.4,0.89,3
+"622","Crutches",2,3.2,1.92,3
+"623","Gummy Bears 8 oz",1,1.5,0.71,2
+"624","Cold Pack 4 pack",1,1,0,2
+"625","Teething Gel 60 ct",1,2,1,3
+"626","Sertraline 0.5% Drops",2,1.75,0.89,2
+"627","Dish Soap 30 ct",3,1.75,1.5,3
+"628","Ibuprofen 250 mg Drops",3,1.67,0.52,2
+"629","Antacid Tablets 1% Inhaler",3,2,0.82,3
+"630","Bandage Assortment 8 oz",2,2.5,1,3
+"631","Omeprazole 1% Syrup",2,1.85,1.07,3
+"632","Albuterol 0.5% Cream",2,1.75,1.04,3
+"633","Levothyroxine 20 mg Inhaler",3,1.67,0.82,2
+"634","Formula Powder 24 oz",1,1,0,2
+"635","Paper Towels 12 oz",2,3.5,0.71,1
+"636","Blood Pressure Cuff 4 pack",2,1.5,0.71,2
+"637","Anti-Diarrheal 1% Inhaler",3,2,0,2
+"638","Sleep Aid 5 mg Drops",1,1,0,2
+"639","Dish Soap 90 ct",1,2.38,1.41,3
+"640","Bags (Pack) 16 oz",3,2.67,1.03,3
+"641","Antacid Tablets 1% Inhaler",1,4,0,1
+"642","Gabapentin 50 mg Syrup",2,2.33,0.87,3
+"643","Hydrocortisone Cream 5 mg Drops",3,3,0,1
+"644","Chocolate Bar",3,2,1,3
+"645","First Aid Tape 12 oz",3,1.75,0.5,2
+"646","Hard Candy 120 ct",2,3,0,1
+"647","Levothyroxine 1% Tablets",1,1.71,0.95,2
+"648","Dish Soap 16 oz",3,2,0,2
+"649","Sleep Aid 5 mg Syrup",1,2.2,1.14,3
+"650","Vitamin C 2% Cream",2,1,0,2
+"651","Gauze Pads 16 oz",1,1.5,1,2
+"652","Bandage Assortment 30 ct",1,2,1.41,3
+"653","Bug Spray",3,3,1.41,3
+"654","Anti-Diarrheal 1% Ointment",3,1.33,0.58,2
+"655","Gauze Pads 4 pack",3,2,0.82,3
+"656","Baby Wipes 24 oz",1,2,0,2
+"657","Nebulizer Kit 90 ct",1,1.67,1.15,3
+"658","Amlodipine 20 mg Inhaler",2,1.89,1.17,3
+"659","Nasal Spray 2% Cream",2,3,0,1
+"660","Anti-Diarrheal 0.5% Tablets",3,2.22,0.97,3
+"661","Receipt Paper 30 ct",2,2,0,2
+"662","Formula Powder 24 oz",3,2.5,1.38,3
+"663","Air Freshener 2 pack",2,2,1.73,3
+"664","Pepto Chewables 20 mg Drops",1,1.75,1.16,3
+"665","Ice Pack 90 ct",1,2.5,0.71,3
+"666","Paper Towels 12 oz",3,3,1.41,3
+"667","Cough Syrup 100 mg Tablets",2,2,1.41,3
+"668","Allergy Relief 20 mg Ointment",2,1.67,1.15,3
+"669","Amlodipine 20 mg Inhaler",1,2.5,1.35,3
+"670","Sleep Aid 5 mg Drops",2,1.5,1,2
+"671","Hand Sanitizer 60 ct",2,2.2,1.79,3
+"672","Receipt Paper 60 ct",2,1,0,2
+"673","Albuterol 100 mg Drops",3,2.71,1.11,3
+"674","Gabapentin 0.5% Drops",2,2.13,0.83,3
+"675","Gummy Bears 2 pack",1,2.5,0.71,3
+"676","Ibuprofen 1% Syrup",3,2.67,1.53,3
+"677","Sertraline 250 mg Drops",3,2.5,0.85,3
+"678","Gabapentin 0.5% Solution",1,1.8,1.14,3
+"679","Amlodipine 20 mg Tablets",1,2.6,1.52,3
+"680","Amlodipine 20 mg Inhaler",3,1.75,0.89,2
+"681","Lisinopril 20 mg Inhaler",1,2.86,1.46,3
+"682","Anti-Diarrheal 50 mg Tablets",2,1.83,0.75,2
+"683","Losartan 20 mg Drops",2,1.63,0.74,2
+"684","Lisinopril 100 mg Cream",3,2.78,1.09,3
+"685","Dish Soap 120 ct",1,2.5,2.12,3
+"686","Gabapentin 20 mg Inhaler",1,1.71,1.11,3
+"687","UNKNOWN",3,1.91,1.02,3
+"688","Gummy Bears 2 pack",3,1,0,2
+"689","Antacid Tablets 50 mg Capsules",1,2,0.71,2
+"690","Lisinopril 10 mg Solution",3,1.5,0.76,2
+"691","Paper Towels 12 oz",1,1.75,0.96,2
+"692","Heating Pad 16 oz",1,2.67,1.15,3
+"693","Hydrochlorothiazide 2% Solution",1,2.14,1.07,3
+"694","Hand Sanitizer",3,1.33,0.58,2
+"695","Hand Sanitizer 1 pack",1,2,1.41,3
+"696","Air Freshener 90 ct",3,2.17,0.75,3
+"697","Levothyroxine 100 mg Cream",3,2,0.89,3
+"698","Light Bulbs 90 ct",2,2.57,1.27,3
+"699","Antiseptic Wipes 4 pack",3,2.6,1.14,3
+"700","Hand Sanitizer 16 oz",2,2.75,1.26,3
+"701","Amlodipine 10 mg Tablets",3,2,1.15,3
+"702","Sleep Aid 50 mg Inhaler",1,2,0,2
+"703","Cleaning Wipes 12 oz",2,2,0,2
+"704","Citalopram 250 mg Ointment",2,2.22,1.09,3
+"705","Nasal Spray 20 mg Syrup",2,2.58,1.88,3
+"706","Gummy Bears 120 ct",1,2.2,1.3,3
+"707","Levothyroxine 100 mg Cream",1,2.07,0.8,3
+"708","Bandage Assortment 8 oz",1,1.33,0.58,2
+"709","Bags (Pack) 2 pack",2,1.83,0.75,2
+"710","Losartan 1% Cream",1,2.8,2.95,3
+"711","Nasal Spray 10 mg Inhaler",3,1,0,2
+"712","Baby Wipes 24 oz",3,1.5,0.71,2
+"713","Mints 60 ct",2,1.67,0.58,2
+"714","Printer Ink",1,1.67,0.82,2
+"715","Cough Syrup 20 mg Syrup",2,2.13,0.99,3
+"716","Omeprazole 50 mg Capsules",1,2,0,2
+"717","Sunscreen 24 oz",2,1,0,2
+"718","Hydrocortisone Cream 50 mg Solution",3,2.67,1.21,3
+"719","Allergy Relief 10 mg Cream",1,2.5,2.12,3
+"720","Paper Towels 30 ct",1,2,1,3
+"721","Pepto Chewables 250 mg Syrup",2,2.5,1.38,3
+"722","Metformin 1% Tablets",2,2,1,3
+"723","First Aid Tape 8 oz",3,3.4,1.14,1
+"724","Thermometer 120 ct",1,1.67,0.58,2
+"725","Amlodipine 50 mg Cream",2,1.91,0.83,2
+"726","Hydrocortisone Cream 100 mg Ointment",2,2.33,1.51,3
+"727","Lisinopril 1% Solution",2,1.75,0.89,2
+"728","First Aid Tape 24 oz",2,2.25,0.96,3
+"729","Amoxicillin",1,2,1.05,3
+"730","Acetaminophen 100 mg Solution",1,1.6,0.89,2
+"731","Nasal Spray 2% Cream",1,1.5,1,2
+"732","Nasal Spray 10 mg Capsules",1,1.67,1.15,3
+"733","Allergy Relief 0.5% Cream",1,2,1,3
+"734","Lisinopril 0.5% Cream",3,1.55,0.93,2
+"735","Cough Syrup 20 mg Syrup",1,1,0,2
+"736","Ibuprofen 10 mg Inhaler",2,3.5,3.11,3
+"737","Acetaminophen 2% Tablets",3,2,0.76,2
+"738","Sunscreen 24 oz",1,1,0,2
+"739","Crutches 16 oz",1,1.67,0.58,2
+"740","Chocolate Bar 4 pack",1,3,0,1
+"741","Paper Towels 4 pack",3,2,1,3
+"742","Receipt Paper",2,1.86,0.69,2
+"743","Acetaminophen 2% Tablets",1,2,0,2
+"744","Lisinopril 10 mg Solution",1,2.4,1.67,3
+"745","Receipt Paper",1,2.2,0.84,3
+"746","Lisinopril 10 mg Tablets",2,2.56,1.24,3
+"747","Hand Sanitizer 1 pack",3,1.75,0.96,2
+"748","Cough Syrup 0.5% Ointment",2,3,0,1
+"749","Thermometer 30 ct",1,1.67,1.15,3
+"750","Vitamin C 0.5% Tablets",1,2.83,0.98,3
+"751","Antiseptic Wipes 12 oz",2,1.33,0.58,2
+"752","Metformin 500 mg Solution",2,2.33,1.15,3
+"753","Ice Pack 90 ct",3,1,0,2
+"754","Lisinopril 1% Capsules",2,2.14,1.57,3
+"755","Bandage Assortment 30 ct",3,2,0,2
+"756","Nasal Spray 10 mg Capsules",2,1.6,0.89,2
+"757","Diapers 60 ct",1,1,0,2
+"758","Losartan 2% Cream",2,2,1.55,3
+"759","Amlodipine 20 mg Ointment",3,2,0.71,2
+"760","Allergy Relief 20 mg Ointment",3,1.67,1.15,3
+"761","Amlodipine 50 mg Cream",1,2.25,1.5,3
+"762","Receipt Paper 90 ct",2,4,0,1
+"763","Nebulizer Kit 60 ct",1,1.5,0.71,2
+"764","Lisinopril 100 mg Drops",2,1.83,0.98,3
+"765","Nasal Spray 500 mg Syrup",3,3.5,0.71,1
+"766","Sleep Aid 50 mg Inhaler",3,2.25,1.16,3
+"767","Anti-Diarrheal 0.5% Tablets",2,2.8,0.84,3
+"768","Sertraline 0.5% Inhaler",1,1.88,0.99,3
+"769","Dish Soap 30 ct",2,2.8,1.1,3
+"770","Acetaminophen 2% Tablets",2,1.67,1.15,3
+"771","Baby Lotion 1 pack",3,2,0.82,3
+"772","Ibuprofen 1% Syrup",1,1.33,0.58,2
+"773","Hydrocortisone Cream 100 mg Syrup",2,2.17,1.17,3
+"774","Levothyroxine 100 mg Inhaler",1,1.4,0.55,2
+"775","Dish Soap 30 ct",1,2,1.32,3
+"776","Sertraline 20 mg Solution",1,1.67,0.82,2
+"777","First Aid Tape 4 pack",2,2.33,1.37,3
+"778","Gummy Bears 24 oz",3,2,0,2
+"779","Teething Gel 24 oz",3,3,0,1
+"780","Chocolate Bar 1 pack",2,2,1.41,3
+"781","Nasal Spray 10 mg Capsules",3,2,1.41,3
+"782","Bandage Assortment 24 oz",2,1.86,1.21,3
+"783","Hand Sanitizer 24 oz",1,1.33,0.58,2
+"784","Crutches 60 ct",2,1,0,2
+"785","Heating Pad",2,1.86,0.9,3
+"786","Ibuprofen",2,1.82,0.95,3
+"787","Label Rolls 4 pack",2,2,1.73,3
+"788","Nasal Spray 250 mg Capsules",1,1.33,0.58,2
+"789","Mints 24 oz",2,1.5,0.71,2
+"790","Albuterol 100 mg Tablets",1,1.78,1.09,3
+"791","Atorvastatin 250 mg Syrup",3,1.5,0.84,2
+"792","Light Bulbs 4 pack",2,3,0,1
+"793","Cleaning Wipes 8 oz",3,1,0,2
+"794","Cleaning Wipes 120 ct",3,3.33,0.58,1
+"795","Cold Pack 2 pack",1,1,0,2
+"796","Ibuprofen 50 mg Inhaler",1,2.5,1,3
+"797","Hand Sanitizer 2 pack",2,1.83,0.98,3
+"798","Cleaning Wipes 120 ct",2,1.67,1.15,3
+"799","Hydrocortisone Cream 10 mg Syrup",1,1.5,0.71,2
+"800","Citalopram 1% Drops",3,1.8,0.84,2
+"801","First Aid Tape 120 ct",3,2.6,2.07,3
+"802","Mints 30 ct",2,2.5,2.12,3
+"803","Amoxicillin 2% Tablets",1,1.88,1.13,3
+"804","Hydrocortisone Cream 100 mg Ointment",1,2,1,3
+"805","Sertraline 5 mg Cream",1,2.5,1.22,3
+"806","Acetaminophen 250 mg Solution",1,2.8,0.84,3
+"807","Teething Gel 90 ct",2,1,0,2
+"808","Baby Lotion 8 oz",3,3.5,0.71,1
+"809","Hand Sanitizer 16 oz",3,2.2,0.84,3
+"810","Hard Candy 120 ct",3,2.33,1.03,3
+"811","Allergy Season Pack 4 pack",1,2,1,3
+"812","Lisinopril 100 mg Cream",2,2.29,0.76,3
+"813","Gummy Bears 24 oz",1,1,0,2
+"814","Cold Pack 4 pack",3,2.5,1.29,3
+"815","Lisinopril 20 mg Tablets",2,2.09,1.04,3
+"816","Amoxicillin",3,2.55,1.44,3
+"817","Gummy Bears 4 pack",2,2,1.41,3
+"818","Metformin 5 mg Syrup",1,1.63,0.92,2
+"819","Nasal Spray 100 mg Tablets",2,1.57,0.79,2
+"820","Printer Ink",2,2,1.05,3
+"821","Baby Wipes 30 ct",1,2,1,3
+"822","Atorvastatin 50 mg Drops",3,1.75,0.89,2
+"823","Air Freshener 90 ct",2,2.11,0.93,3
+"824","Losartan 250 mg Capsules",2,2,1.07,3
+"825","Gloves (Box) 1 pack",2,1.33,0.58,2
+"826","Gloves (Box) 24 oz",3,2,0,2
+"827","Crutches 24 oz",2,2,1,3
+"828","Baby Shampoo",3,1.25,0.5,2
+"829","Gummy Bears 120 ct",2,1.5,0.55,2
+"830","Omeprazole 1% Syrup",3,1.5,0.53,2
+"831","Nasal Spray 20 mg Solution",2,2.13,1.13,3
+"832","Hand Warmers 1 pack",1,1.33,0.58,2
+"833","Acetaminophen 2% Inhaler",3,2,1,3
+"834","Albuterol 100 mg Tablets",3,2.14,1.46,3
+"835","Gabapentin 0.5% Drops",3,2,1.55,3
+"836","Formula Powder 24 oz",2,2.5,0.71,3
+"837","Anti-Diarrheal 1% Ointment",2,2.33,1.53,3
+"838","Bandage Assortment 12 oz",1,1.25,0.5,2
+"839","Nasal Spray 5 mg Tablets",3,1.17,0.41,2
+"840","Levothyroxine 250 mg Cream",2,1.92,1.04,3
+"841","Baby Shampoo 2 pack",3,1,0,2
+"842","Nasal Spray 100 mg Tablets",3,2,0,2
+"843","Crutches 16 oz",3,2.33,1.53,3
+"844","Trash Bags 4 pack",3,2.08,1.08,3
+"845","Gummy Bears 30 ct",2,1.8,0.84,2
+"846","Allergy Season Pack 4 pack",3,3,0,1
+"847","Cleaning Wipes 8 oz",2,1.5,0.71,2
+"848","Receipt Paper 60 ct",1,1.67,1.15,3
+"849","Hand Warmers 30 ct",2,2,0,2
+"850","Gummy Bears 2 pack",2,2,1.41,3
+"851","Atorvastatin 50 mg Drops",1,2,1.15,3
+"852","Vitamin C 0.5% Ointment",1,1.67,0.58,2
+"853","Sour Gummies 120 ct",2,1.25,0.5,2
+"854","Hand Warmers 120 ct",1,2.5,0.71,3
+"855","Albuterol 5 mg Syrup",1,2,0.71,2
+"856","Nasal Spray 2% Cream",3,2.33,1.21,3
+"857","Vitamin C 0.5% Ointment",3,1.33,0.58,2
+"858","Atorvastatin 20 mg Cream",1,2,0.87,3
+"859","Bags (Pack) 12 oz",1,2,0,2
+"860","Sertraline 250 mg Drops",1,1.83,0.41,2
+"861","Laundry Detergent 120 ct",3,1.5,0.71,2
+"862","Antiseptic Wipes 4 pack",1,3.33,0.58,1
+"863","Diapers",2,1.4,0.55,2
+"864","Holiday Candy 90 ct",1,1.5,0.58,2
+"865","Dish Soap 16 oz",2,1.57,0.79,2
+"866","Allergy Relief 10 mg Cream",2,1.6,0.89,2
+"867","Nebulizer Kit 30 ct",2,2,0.63,2
+"868","Pepto Chewables 5 mg Cream",2,2,1.73,3
+"869","Nasal Spray 10 mg Inhaler",2,1.17,0.41,2
+"870","Laundry Detergent 24 oz",3,1.5,0.71,2
+"871","Crutches 24 oz",1,2,0,2
+"872","Ibuprofen 250 mg Drops",1,2.25,1.5,3
+"873","Levothyroxine 1% Tablets",2,1.75,0.71,2
+"874","Sunscreen 60 ct",3,3,1.73,3
+"875","Sertraline 100 mg Capsules",2,1.86,1.46,3
+"876","Amoxicillin 10 mg Ointment",3,2.67,1.5,3
+"877","Lisinopril 0.5% Cream",2,1.87,1.06,3
+"878","Allergy Season Pack 12 oz",3,1.75,0.96,2
+"879","Paper Towels",3,2.43,1.51,3
+"880","Paper Towels 1 pack",3,1.33,0.58,2
+"881","Bags (Pack) 16 oz",1,1.5,0.71,2
+"882","Sour Gummies 4 pack",2,1,0,2
+"883","Hydrocortisone Cream 1% Tablets",1,2,1.41,3
+"884","Gabapentin 0.5% Inhaler",2,2,1,3
+"885","Teething Gel 60 ct",2,1.2,0.45,2
+"886","Holiday Candy 90 ct",2,2.2,1.1,3
+"887","Antacid Tablets 100 mg Capsules",2,3,1.41,3
+"888","Albuterol 20 mg Syrup",3,3,1.2,3
+"889","Hand Sanitizer 60 ct",1,3,0,1
+"890","Cold Pack 120 ct",3,1.33,0.58,2
+"891","Crutches 60 ct",1,2.33,1.53,3
+"892","Hydrocortisone Cream 10 mg Syrup",2,2.25,1.26,3
+"893","Allergy Relief 1% Ointment",1,2,1.15,3
+"894","Sleep Aid 20 mg Syrup",3,2.75,1.26,3
+"895","Levothyroxine 1% Syrup",2,2,0.58,2

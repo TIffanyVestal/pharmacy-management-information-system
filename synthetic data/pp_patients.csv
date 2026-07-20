@@ -1,0 +1,4 @@
+pat_id,pat_first,pat_last,pat_dob,pat_phone,pat_email,loc_id
+PPDEMO0601,Nora,Bennett,1984-02-14,3305550601,nora.bennett@patientdemo.org,1
+PPDEMO0602,Caleb,Morris,1977-09-03,3305550602,caleb.morris@patientdemo.org,2
+PPDEMO0603,Ava,Reed,1991-11-22,3305550603,ava.reed@patientdemo.org,3

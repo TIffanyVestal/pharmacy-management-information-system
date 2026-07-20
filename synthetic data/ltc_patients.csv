@@ -1,0 +1,4 @@
+pat_id,pat_first,pat_last,pat_dob,pat_phone,pat_email,loc_id
+LTCDEMO0601,Evelyn,Parker,1942-01-19,3305550611,evelyn.parker@ltcdemo.org,1
+LTCDEMO0602,Henry,Collins,1939-06-08,3305550612,henry.collins@ltcdemo.org,2
+LTCDEMO0603,Lillian,Hayes,1948-12-30,3305550613,lillian.hayes@ltcdemo.org,3

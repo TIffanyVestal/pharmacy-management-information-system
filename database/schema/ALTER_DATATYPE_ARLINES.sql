@@ -1,0 +1,1 @@
+ALTER TABLE ar_lines ALTER COLUMN ar_line_price SET DATA TYPE MONEY;

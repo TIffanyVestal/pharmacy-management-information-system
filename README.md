@@ -4,6 +4,8 @@ A centralized PostgreSQL-based management information system developed for a mul
 
 This system demonstrates database design, ETL development, SQL programming, Python automation, R analytics, and Tableau reporting in a realistic business environment.
 
+🎥 **Watch the Project Demo:**  https://youtu.be/mw09VrKyBf0
+
 ## Technologies
 
 - PostgreSQL

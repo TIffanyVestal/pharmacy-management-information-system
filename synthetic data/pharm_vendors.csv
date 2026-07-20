@@ -1,0 +1,5 @@
+vendor_id,vendor_name,vendor_terms,vendor_limit,pay_priority,ap_contact_person,vendor_phone,vendor_email,vendor_w9,vendor_active
+113,Huckston Medical Group,NET15,"$25,000.00",1,Morgan Ellis,(330) 555-4313,ap@huckstonmedical.com,NULL,True
+114,Northfield Pharmacy Supply,NET30,"$40,000.00",2,Avery Brooks,(330) 555-4314,billing@northfieldrxsupply.com,NULL,True
+115,BrindleCare Wholesale,NET10,"$18,500.00",1,Jordan Hart,(330) 555-4315,statements@brindlecare.com,NULL,True
+116,Willowbend LTC Supply,NET45,"$55,000.00",2,Taylor Quinn,(330) 555-4316,ap@willowbendltc.com,NULL,True
